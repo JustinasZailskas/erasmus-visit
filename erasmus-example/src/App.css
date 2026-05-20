@@ -1,0 +1,101 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.94);
+  padding: 2rem 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(31, 54, 100, 0.12);
+}
+
+#result {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.counter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.theme-block {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 1.8rem;
+  margin: 0;
+  font-size: 1rem;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+  background: #5b7cff;
+  color: white;
+  box-shadow: 0 12px 25px rgba(91, 124, 255, 0.2);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(91, 124, 255, 0.25);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+#theme-toggle {
+  background: #4b9ce5;
+}
+
+#theme-toggle:hover {
+  background: #3b8ad5;
+}
+
+#decrease {
+  background: #ff6b6b;
+}
+
+#decrease:hover {
+  background: #ff5252;
+}
+
+body.dark-theme .container {
+  background: rgba(21, 28, 48, 0.96);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-theme button {
+  box-shadow: 0 12px 25px rgba(30, 80, 200, 0.22);
+}
+
+body.dark-theme #theme-toggle {
+  background: #72a7ff;
+}
+
+body.dark-theme #decrease {
+  background: #ff7b7b;
+}
+
+@media (max-width: 520px) {
+  .container {
+    width: calc(100% - 2rem);
+    padding: 1.5rem;
+    box-sizing: border-box;
+  }
+
+  .counter-buttons {
+    flex-direction: column;
+  }
+}
